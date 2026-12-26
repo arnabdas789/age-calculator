@@ -1,0 +1,4 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Age Calculator</title><style>body{font-family:sans-serif;background:#111;color:#fff;padding:20px;text-align:center}button,input,select,textarea{padding:14px;border:none;border-radius:14px;font-size:16px;margin:5px}button{background:#00c853;color:#fff;font-weight:bold}#out{font-size:28px;margin:20px;color:#00e676}</style></head><body>
+<h1>Age Calculator</h1><input id="d" type="date"><br>
+<button onclick="go()">Calculate</button><div id="out"></div><p>By Arnab Das</p>
+<script>function go(){let b=new Date(d.value),n=new Date(),a=n.getFullYear()-b.getFullYear();if(n<new Date(n.getFullYear(),b.getMonth(),b.getDate()))a--;out.textContent=a+' years old'}</script></body></html>
